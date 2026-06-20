@@ -1,0 +1,83 @@
+.circle {
+  background-color: #fdc435;
+  width: 800px;
+  height: 550px;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(15%, -15%);
+  z-index: -1;
+  overflow: hidden;
+  box-shadow: inset 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.circle img {
+  margin-top: 220px;
+  margin-left: 100px;
+  width: 400px;
+  animation: moveUpDown 3s ease-in-out infinite;
+}
+
+@keyframes moveUpDown {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.hero-text {
+  margin-top: 100px;
+  margin-left: 100px;
+  width: 500px;
+}
+
+.hero-role {
+  color: #fdc435;
+}
+
+.hero-text h1 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 3rem;
+  color: rgb(44, 44, 44);
+}
+
+.hero-intro {
+  color: gray;
+  margin-top: 30px;
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+button {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 14px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.05);
+}
+
+.btn-P {
+  padding: 10px 20px;
+  background-color: #fdc435;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-L {
+  padding: 10px 20px;
+  color: black;
+  border: inset 1px solid black;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 10px;
+}
