@@ -1,6 +1,7 @@
 import "./Projects.css";
 import Card from "./Card";
 import content from "./content";
+import link from "./content";
 
 const Projects = () => {
   return (
@@ -14,6 +15,7 @@ const Projects = () => {
             description={project.description}
             image={project.image}
             variant={project.variant}
+            link={project.link}
           />
         ))}
       </section>

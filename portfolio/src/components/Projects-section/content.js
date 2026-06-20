@@ -1,26 +1,14 @@
 import cardImg from "../../assets/project-photos/tame-impala.jpeg";
+import cardImg2 from "../../assets/project-photos/project-1.png";
 
 const projects = [
   {
     id: 1,
-    title: "Project One",
-    description: "This project demonstrates a clean UI layout using React.",
-    image: cardImg,
+    title: "TrackJob",
+    description: "A clean and responsive Job Tracker frontend project that helps users organize and monitor their job applications in one place. It allows users to add job entries with details like company, role, and status (applied, interview, rejected), and provides an intuitive dashboard to quickly view application progress and stay organized during the job hunt.",
+    image: cardImg2,
     variant: "normal",
-  },
-  {
-    id: 2,
-    title: "Project Two",
-    description: "A reusable card component with reversed layout.",
-    image: cardImg,
-    variant: "reverse",
-  },
-  {
-    id: 3,
-    title: "Project Three",
-    description: "A reusable card component with reversed layout.",
-    image: cardImg,
-    variant: "normal",
+    link: "https://job-tracker-rouge-five.vercel.app/"
   },
 ];
 
