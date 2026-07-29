@@ -81,3 +81,88 @@ button:hover {
   cursor: pointer;
   margin-left: 10px;
 }
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .circle {
+    width: 600px;
+    height: 420px;
+    transform: translate(10%, -10%);
+  }
+
+  .circle img {
+    margin-top: 180px;
+    margin-left: 60px;
+    width: 320px;
+  }
+
+  .hero-text {
+    margin-top: 80px;
+    margin-left: 60px;
+    width: 420px;
+  }
+
+  .hero-text h1 {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .circle {
+    width: 420px;
+    height: 360px;
+    right: -30px;
+    transform: translate(5%, -5%);
+  }
+
+  .circle img {
+    margin-top: 150px;
+    margin-left: 30px;
+    width: 240px;
+  }
+
+  .hero-text {
+    margin-top: 40px;
+    margin-left: 24px;
+    width: 320px;
+    padding-right: 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-intro {
+    font-size: 15px;
+  }
+
+  button {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .circle {
+    display: none;
+  }
+
+  .hero-text {
+    margin: 28px 16px;
+    width: auto;
+  }
+
+  .hero-text h1 {
+    font-size: 1.4rem;
+  }
+
+  .hero-intro {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px 14px;
+    box-sizing: border-box;
+  }
+}

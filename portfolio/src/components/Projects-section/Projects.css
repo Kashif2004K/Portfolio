@@ -6,3 +6,20 @@
   margin-bottom: 80px;
   text-decoration-color: #fdc435;
 }
+
+@media (max-width: 768px) {
+  .p-h {
+    margin-top: 80px;
+    margin-bottom: 40px;
+    font-size: 1.2rem;
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .p-h {
+    margin-top: 48px;
+    margin-bottom: 28px;
+    font-size: 1.05rem;
+  }
+}
